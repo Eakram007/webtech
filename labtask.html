@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+    <script src="labtask.js"></script>
+</head>
+<body>
+
+<h1>Login Form Test</h1>
+
+<form onsubmit="return collect_data();">
+    <table>
+        <tr>
+            <td>Email</td>
+            <td>
+                <input type="text" id="email" placeholder="Enter your email" onchange="getEmail();">
+            </td>
+            <td><p id="emailErr"></p></td>
+        </tr>
+
+        <tr>
+            <td>Password</td>
+            <td>
+                <input type="password" id="password" placeholder="Enter your password" onkeyup="getPassword();">
+            </td>
+            <td><p id="passwordErr"></p></td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td>
+                <input type="submit" value="Login">
+            </td>
+        </tr>
+    </table>
+</form>
+
+<p id="count"></p>
+
+</body>
+</html>
